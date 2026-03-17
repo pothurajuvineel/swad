@@ -1,0 +1,22 @@
+# Example Render service manifest. Use as a template when creating a service via render.com
+# Replace env values in Render dashboard (do NOT commit secrets).
+
+services:
+  - type: web
+    name: swad-web
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    buildCommand: ""
+    startCommand: ""
+    envVars:
+      - key: DB_DRIVER
+        value: mysql
+      - key: DB_HOST
+        value: "REPLACE_WITH_DB_HOST"
+      - key: DB_NAME
+        value: "REPLACE_WITH_DB_NAME"
+      - key: DB_USER
+        value: "REPLACE_WITH_DB_USER"
+      - key: DB_PASS
+        value: "REPLACE_WITH_DB_PASS"

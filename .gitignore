@@ -1,0 +1,10 @@
+# Ignore local and production config files
+includes/db.php
+uploads/
+
+# Composer / vendor (if added later)
+vendor/
+
+# OS files
+Thumbs.db
+desktop.ini
