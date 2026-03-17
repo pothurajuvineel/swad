@@ -1,0 +1,714 @@
+﻿SWAD HOLDINGS LTD
+Website Content & Design Specification
+Confidential — Internal Use Only
+Version 2.0
+Prepared by SWAD Corporate Office
+Table of Contents
+TOC \h \o "1-3" \t "Heading 1,1,Heading 2,2,Heading 3,3"
+Website Design System
+This section defines the visual language, layout system, and component guidelines to be applied consistently across all pages of the SWAD Holdings Ltd website.
+Brand Aesthetic
+The SWAD Holdings website must communicate institutional authority, generational permanence, and African global ambition. The aesthetic should feel sophisticated without being cold — the visual equivalent of a sovereign institution that operates with both scale and purpose.
+Quiet dominance. Not a company advertising itself — a group whose scale speaks for itself.
+Colour Palette
+Primary — Deep Navy
+#1A1A2E — Page backgrounds, hero sections, navigation bar
+Accent — Antique Gold
+#B8972A — Headings, dividers, hover states, CTAs, icon accents
+Secondary — Charcoal
+#2C2C3E — Card backgrounds, secondary panels
+Neutral — Warm White
+#F5F0E8 — Body text backgrounds, content areas
+Text Primary
+#1A1A2E — All headings and major labels
+Text Body
+#333333 — All paragraph and body text
+Gold Rule
+#C9A84C — Divider lines, borders, subtle highlights
+Pure White
+#FFFFFF — Text on dark backgrounds, icon fills
+Typography
+Display / Hero Headings
+Canela (serif) or Freight Display — 64–80px, bold, letter-spacing -0.02em
+Section Headings (H1)
+Inter or Neue Haas Grotesk — 40–48px, semi-bold
+Sub-Headings (H2)
+Inter — 28–32px, medium weight
+Body Text
+Inter — 16–18px, regular, line-height 1.7
+Labels / Caps
+Inter — 11–12px, ALL CAPS, letter-spacing 0.15em
+Navigation
+Inter — 14px, medium, uppercase
+Fallback Stack
+Arial, Helvetica, sans-serif
+Layout Grid
+Max Content Width
+1280px — centred with auto margins
+Column Grid
+12-column grid with 24px gutters
+Section Padding
+120px vertical padding per section
+Mobile Breakpoint
+768px — collapse to single column
+Tablet Breakpoint
+1024px — 2-column maximum
+Navigation
+The site uses a fixed top navigation bar across all pages with the following specifications:
+Dark navy background (#1A1A2E) with 1px gold bottom border on scroll
+SWAD Holdings Ltd logotype left-aligned in gold
+Navigation links right-aligned: About | Group | Subsidiaries | Strategy | Governance | Foundation | Newsroom | Careers | Contact
+Active state: gold underline, 2px
+Subsidiaries link triggers a 2-column mega menu dropdown showing all 10 subsidiaries
+Mobile: hamburger icon collapsing to full-screen overlay menu
+CTA button — "Explore the Group" — gold background with dark text, top right
+Recurring Components
+Hero Section
+Full-viewport-height hero with dark navy background
+Optional subtle animated background: slow-drifting particle grid or topographic map lines in low-opacity gold
+Centre-aligned headline in display font, sub-headline, and one CTA button
+Thin gold horizontal rule below headline
+Section Divider
+Full-width horizontal rule in gold, 1px, with 80px vertical margin
+Optional: section label in small caps above rule (e.g. "OUR SUBSIDIARIES")
+Card Component
+White or warm-white background, 2px gold left border, 24px padding
+Hover state: subtle lift via box-shadow, gold border transitions to full perimeter
+Used for: subsidiary listings, leadership bios, news items
+Stat / Number Block
+Large gold numeral (48px bold), descriptive label in small caps below (12px, dark navy)
+Used in Homepage hero and About sections
+Footer
+Three-column layout: SWAD brand block | Site links | Legal & contact
+Dark navy background, gold logotype, white body text
+Bottom bar: copyright, privacy policy, legal notice, registered jurisdiction
+Registered details: SWAD Holdings Ltd, Cayman Islands. Headquarters: Lagos, Nigeria.
+Interaction & Animation
+Page load: subtle fade-in for hero text — 300ms ease
+Section entry: elements slide up gently on scroll-into-view via IntersectionObserver
+Hover transitions: 200ms ease on all interactive elements
+No autoplay video except optional muted hero background loops
+SEO & Meta Structure
+Title format: [Page Name] | SWAD Holdings Ltd
+Meta description: 150–160 character summary per page
+Open Graph tags: og:title, og:description, og:image (dark navy card with gold logo)
+Canonical URLs, Organisation schema structured data, sitemap.xml
+Primary language: English
+Page 1: Homepage
+  DESIGN NOTE: URL: swadholdingsltd.com  |  Template: Full-width hero + modular sections  |  Background: Deep navy with subtle animated gold topographic lines
+1.1  Hero Section
+Visual: Full-viewport hero. Dark navy background with a slow-animated topographic map line pattern in gold at 5% opacity. SWAD Holdings logotype centred at top before transitioning to the sticky navigation on scroll.
+Primary Headline:
+Building the Institutions that Africa Deserves.
+Sub-headline:
+SWAD Holdings Ltd is a privately held, family-owned global investment and operating group — headquartered in Lagos, and operating across four continents.
+CTA Button:
+"Explore the Group"  →  Scrolls to subsidiaries overview section
+Scroll Indicator:
+Thin gold animated down-arrow, fades out on scroll
+1.2  Group-at-a-Glance Stats Bar
+  DESIGN NOTE: Full-width charcoal band, white text. Four stat blocks equally spaced across the full width.
+10
+Wholly Owned Subsidiaries
+4
+Global Offices — Lagos, London, Dubai, New York
+30+
+Industries Addressed Across the Group
+1
+Vision — Private & Family-Owned
+1.3  Group Identity Statement
+  DESIGN NOTE: Warm white background. Two-column layout: 60% text left / 40% visual right — a gold line-art silhouette of the African continent.
+Section Label (Small Caps):
+WHO WE ARE
+Heading:
+A Conglomerate Built on Patient Capital.
+Body Copy:
+SWAD Holdings Ltd is the apex holding company of a diversified group of ten wholly owned subsidiaries, each independently headquartered in Nigeria and focused on a distinct sector. We deploy patient, permanent capital — never constrained by quarterly horizons or public market pressures — to build enduring institutions that create lasting value across Africa and the world.
+Founded and chaired by Onyekachi Chinaecherem Ezinwoke, the group spans digital infrastructure, energy, financial services, logistics, real estate, telecommunications, agriculture, mining, and investment. We are not a fund. We are not a venture vehicle. We are a builder — with a multi-decade horizon and the discipline to match.
+1.4  Subsidiaries Overview Grid
+  DESIGN NOTE: Dark navy background. 5×2 responsive card grid. Each card: subsidiary name in white, sector label in gold small caps, 2-line description, gold arrow link. Hover: card lifts, gold border glows.
+Section Label:
+OUR SUBSIDIARIES
+Section Heading:
+Ten Companies. One Vision.
+Card content for each of the ten subsidiary cards in the grid:
+SWAD Digital Solutions
+Technology & Cloud Infrastructure — Building Africa's digital backbone: cloud compute, enterprise AI, consumer platforms, and IT hardware.
+SWAD Energy
+Energy — Integrated energy operations spanning E&P, gas processing, power generation, petroleum product trading, fuel retail, and off-grid distributed energy.
+SWAD Integrated Logistics
+Logistics & Supply Chain — Bonded terminals, cold-chain warehousing, multimodal transport, and procurement services across Africa.
+SWAD Developments
+Real Estate & Hospitality — Commercial, residential, mixed-use developments and premium hospitality assets.
+SWAD Financial Services
+Financial Services — Payments, digital banking, asset management, structured credit, insurance, and crypto OTC.
+SWAD InfraTel
+Telecommunications & Infrastructure — Cell towers, fibre optic networks, data centres, and mobile network operations.
+SWAD Agro International
+Agriculture & Food — Frozen protein, food processing, farming, and global soft commodity trading.
+SWAD Global Resources
+Mining & Metals — Gold, lithium, cobalt, copper, coal, and nickel: exploration, extraction, processing, and trading.
+SWAD Capital
+Investment — Equity investments, venture capital, strategic stakes, and fund-of-funds across private and public markets.
+SWAD Enterprises
+Infrastructure Concessions — Airports, tolling, waste management, water systems, and integrated urban city zones.
+1.5  Our Approach Section
+  DESIGN NOTE: Three-principle layout. Each principle has a gold icon, bold heading, and one paragraph. Alternating layout on desktop; stacked on mobile.
+Section Heading:
+How We Build.
+Principle 1 — Patient Capital
+We measure success in decades, not quarters. Every investment decision is made with a multigenerational horizon — whether we are entering a new sector or deepening our position in an established one. Patience is not a constraint on our ambition; it is the source of it.
+Principle 2 — Operational Excellence
+Each subsidiary is governed by an independent board, managed by professional executives, and held to the highest standards of financial reporting and compliance. We build institutions — not projects.
+Principle 3 — Africa-Anchored, Globally Integrated
+Our headquarters is Lagos. Our ambition is the world. Every business we build is designed to become a category leader on the African continent and a competitive force in global markets in time.
+1.6  SWAD Foundation Teaser
+  DESIGN NOTE: Full-width section. Dark navy background, faded community/education background image with dark overlay. Gold text accents.
+Heading:
+Beyond Commerce. Towards Legacy.
+Body:
+The SWAD Foundation is the philanthropic expression of the group's belief that commercial success carries a corresponding obligation — to the communities that host our businesses, and the generations who will inherit what we build. Focused on global health, education, social justice, innovation, arts and culture, and community service.
+CTA:
+"Learn About the Foundation"  →  Links to /foundation
+1.7  Latest News & Updates
+  DESIGN NOTE: Warm white background. Section label in gold small caps. Heading in dark navy. Three featured news cards in a horizontal row (1/3 width each on desktop, stacked on mobile). Each card: date in gold small caps, category tag (e.g. GROUP | ENERGY | FOUNDATION), headline in bold, 2-line excerpt, and a gold underline 'Read More' link. Below the three cards, a centred CTA button: 'View All News' linking to /newsroom.
+Section Label (Small Caps):
+LATEST FROM SWAD
+Section Heading:
+News & Announcements.
+Featured News Card 1 — Group Announcement
+Date: [Month] [Year]
+Category Tag: GROUP
+Headline: SWAD Holdings Ltd Launches Official Website, Marking a New Chapter of Public Institutional Presence
+Excerpt: SWAD Holdings Ltd today unveiled its official website at swadholdingsltd.com — offering the first comprehensive public presentation of the group's ten subsidiaries, strategy, leadership, and philanthropic mission to partners, governments, and the global business community.
+Link: Read More  →  /newsroom/[article-slug]
+Featured News Card 2 — Energy
+Date: [Month] [Year]
+Category Tag: ENERGY
+Headline: SWAD Energy Ltd Advances Pan-African Fuel Retail Expansion Under the SWAD Energy Retail Brand
+Excerpt: SWAD Energy Ltd has announced the advancement of its pan-African fuel retail network under the SWAD Energy Retail brand, targeting a significant presence across multiple African markets alongside an expanding off-grid and distributed solar energy portfolio.
+Link: Read More  →  /newsroom/[article-slug]
+Featured News Card 3 — Foundation
+Date: [Month] [Year]
+Category Tag: FOUNDATION
+Headline: SWAD Foundation Appoints Dr. Amara Osei as Inaugural Chief Executive Officer
+Excerpt: The SWAD Foundation has announced the appointment of Dr. Amara Osei as its inaugural Chief Executive Officer. Dr. Osei brings over two decades of international development and philanthropy experience to lead the Foundation's programmes across its six focus areas: global health, education, social justice, innovation, arts and culture, and community service.
+Link: Read More  →  /newsroom/[article-slug]
+CTA Below Cards:
+"View All News"  →  Links to /newsroom
+  DESIGN NOTE: CONTENT NOTE: These three news items serve as placeholder articles at site launch. The Newsroom CMS should be configured so that the three most recently published articles are automatically pulled into this homepage section — no manual updates required after initial setup.
+1.8  Footer
+  DESIGN NOTE: Standard footer. Dark navy background. Three columns: brand block | site navigation | legal + contact. Bottom strip: copyright and jurisdiction.
+Footer text: "SWAD Holdings Ltd is a global investment and operating group. Headquarters: Lagos, Nigeria. All rights reserved."
+Page 2: About
+  DESIGN NOTE: URL: /about  |  Template: Story-format long-scroll  |  Tone: Institutional, authoritative, purposeful
+2.1  Page Hero
+Background: Dark charcoal panel with an aerial photograph of Lagos at dusk overlaid at 60% opacity.
+Headline:
+We came to build. We intend to last.
+Sub-headline:
+The story of SWAD Holdings Ltd is a story about conviction — about believing that Africa deserves world-class institutions built by Africans, owned by Africans, and designed to endure for generations.
+2.2  Our Story
+Heading:
+Where It Began.
+Body:
+SWAD Holdings Ltd was founded by Onyekachi Chinaecherem Ezinwoke — known across the group as Marshall — with a singular conviction: that the most consequential companies in Africa's next century would not be built by outsiders seeking a return, but by Africans committed to a legacy.
+The group established its operational headquarters in Lagos, Nigeria — Africa's largest economy and the continent's preeminent commercial city. From that foundation, SWAD has grown into a diversified operating and investment group with ten wholly owned subsidiaries, offices in London, Dubai, and New York, and ambitions that extend across every major sector of global commerce.
+SWAD is not a venture fund. It is not a listed conglomerate. It is a permanently private, family-owned group — structured to maintain independence from short-term market pressures and to serve a long-horizon mission across every business it builds.
+2.3  Mission & Vision
+  DESIGN NOTE: Two-panel layout. Left panel (dark navy): Mission. Right panel (warm white): Vision. Equal width.
+Mission:
+To build enduring, world-class businesses across Africa and global markets — anchored in operational excellence, principled capital allocation, and an unwavering commitment to the communities and economies we serve.
+Vision:
+To become one of the most consequential private conglomerates to emerge from Africa — a group whose subsidiaries are category leaders in their sectors, whose governance is a model for private enterprise on the continent, and whose impact is felt across economies and generations.
+2.4  Core Values
+  DESIGN NOTE: Four-card horizontal strip on warm white. Each card: gold icon, value name in bold, 2-line description.
+Permanence
+We build for the century, not the cycle. Our capital is patient. Our ownership is permanent.
+Excellence
+Every subsidiary is held to world-class standards in governance, talent, and performance. We do not compromise on quality at any level.
+Integrity
+Our word is our contract. We operate transparently with every partner, government, and community we engage.
+Purpose
+Profit is the fuel, not the destination. We create value to fund a legacy — in commerce, in philanthropy, and in Africa's story.
+2.5  Our Structure
+Heading:
+Ten Companies. One Standard. One Long-Term Owner.
+Body:
+SWAD Holdings Ltd sits at the apex of the group as a pure holding company, owning 100% of each of its ten operating subsidiaries. Each subsidiary is independently incorporated in Nigeria, governed by its own independent board, and managed by a professional executive team appointed on merit.
+This structure gives each operating company the governance rigour and accountability of a listed entity, while the group as a whole retains the strategic clarity and long-horizon decisiveness of permanent private ownership. It is a model designed to produce world-class outcomes — at every level of the organisation.
+2.6  Global Footprint
+  DESIGN NOTE: World map on dark navy base with gold location pins at each city. Hover on each pin reveals office details.
+Lagos, Nigeria
+Group Headquarters — all ten subsidiaries are independently domiciled and operationally anchored here.
+London, United Kingdom
+European hub for institutional relationships, capital markets engagement, and European operations.
+Dubai, UAE
+Middle East and global strategic hub for international partnerships and investment activity.
+New York, USA
+North American presence serving institutional relationships and transatlantic deal flow.
+Page 3: Group Structure
+  DESIGN NOTE: URL: /group-structure  |  Template: Visual-first with interactive org chart + explanatory text  |  Tone: Institutional clarity
+3.1  Page Hero
+Headline:
+One Holding Company. Ten Operating Subsidiaries. Unlimited Ambition.
+Sub-headline:
+The SWAD group is structured for permanence, clarity, and institutional governance. Each subsidiary operates with full independence while contributing to a singular, long-horizon group vision.
+3.2  Structural Overview Diagram
+  DESIGN NOTE: Full-width interactive SVG org chart on warm white background. SWAD Holdings Ltd at top in gold box. Lines branching to 10 subsidiary boxes in charcoal with gold borders. Click on any subsidiary navigates to its page. On mobile, rendered as a vertically scrollable list.
+Chart Title:
+SWAD Holdings Ltd — Group Architecture
+Holding Company Node:
+SWAD Holdings Ltd — Cayman Islands | HQ: Lagos, Nigeria | Founder & Executive Chairman: Onyekachi Chinaecherem Ezinwoke
+Ten Subsidiary Nodes:
+SWAD Digital Solutions Ltd | SWAD Energy Ltd | SWAD Integrated Logistics Ltd | SWAD Developments Ltd | SWAD Financial Services Ltd | SWAD InfraTel Ltd | SWAD Agro International Ltd | SWAD Global Resources Ltd | SWAD Capital Ltd | SWAD Enterprises Ltd
+3.3  Group Governance Philosophy
+Heading:
+Governed Like a Public Company. Owned Like a Family Business.
+Body:
+Each SWAD subsidiary is governed by an independent board of directors, led by a professionally appointed Chief Executive Officer, and audited annually by internationally reputable firms. Financial discipline is non-negotiable. Governance independence is structural, not aspirational.
+The group's apex governance is exercised by the Executive Chairman through the Holding Company, supported by the SWAD Corporate Intelligence Office — a group-level function responsible for intelligence, risk management, and security across all subsidiaries and jurisdictions.
+3.4  SWAD Corporate Intelligence Office
+The SWAD Corporate Intelligence Office (SCIO) is the group's internal intelligence, risk, and security function. It provides a consistent layer of group-wide oversight that protects the interests, assets, and reputation of SWAD Holdings and all its subsidiaries across every jurisdiction in which the group operates.
+Page 4: Leadership
+  DESIGN NOTE: URL: /leadership  |  Template: Portrait + bio card layout  |  Tone: Authoritative, personal, gravitas
+4.1  Page Hero
+Headline:
+Led by vision. Governed by discipline. Built to outlast.
+Sub-headline:
+The SWAD group is led by its founder and a team of senior executives who set the direction of the group and uphold the governance standards that underpin everything SWAD builds.
+4.2  Founder & Executive Chairman
+  DESIGN NOTE: Full-width section. Left: large professional portrait. Right: bio text. Dark navy background.
+Name:
+Onyekachi Chinaecherem Ezinwoke
+Title:
+Founder, CEO & Executive Chairman — SWAD Holdings Ltd
+Bio Copy:
+Onyekachi Chinaecherem Ezinwoke — known across the group as Marshall — is the founder, CEO, and Executive Chairman of SWAD Holdings Ltd. He established the group with the conviction that Africa's next generation of world-class institutions would be built by Africans, governed by Africans, and designed to last beyond any single generation.
+Under his leadership, SWAD has been built into a diversified operating and investment group with ten wholly owned subsidiaries spanning digital infrastructure, energy, financial services, logistics, real estate, telecommunications, agriculture, mining, and investment — with offices in Lagos, London, Dubai, and New York.
+Marshall holds a Bachelor of Arts in History and International Studies from Imo State University. He brings a rare combination of long-horizon strategic thinking, deep commercial instinct, and an Africa-anchored global perspective to the leadership of the group. As Executive Chairman, he sets the group's long-term strategic direction and serves as its principal interface with governments, institutions, and strategic partners worldwide.
+4.3  Group Executive Team
+  DESIGN NOTE: Card grid — 3 per row on desktop, 2 on tablet, 1 on mobile. Each card: portrait (3:4 ratio), name in bold, title in gold small caps, 4–5 line bio. Warm white background.
+Group Chief Operating Officer
+James Okonkwo | Lagos, Nigeria
+James Okonkwo serves as Group Chief Operating Officer of SWAD Holdings Ltd, responsible for the day-to-day coordination and operational management of the group's ten subsidiaries. He brings over two decades of experience in multinational corporate management across Sub-Saharan Africa, having previously held senior executive roles at two of Nigeria's largest diversified conglomerates. He holds an MBA from the London Business School and a BSc in Economics from the University of Lagos.
+Group Chief Financial Officer
+Adaeze Nwachukwu | Lagos, Nigeria
+Adaeze Nwachukwu is Group Chief Financial Officer of SWAD Holdings Ltd, overseeing group-wide treasury, capital allocation, financial reporting, and audit relationships across all ten subsidiaries. She brings deep expertise in corporate finance and capital markets, having previously served as CFO of a major Nigerian conglomerate and as a senior investment banker at a leading pan-African financial institution. She is a Fellow of the Institute of Chartered Accountants of Nigeria and holds a master's degree in Finance from Imperial College London.
+Group General Counsel
+Chukwuemeka Eze | Lagos, Nigeria
+Chukwuemeka Eze is Group General Counsel of SWAD Holdings Ltd, leading all legal and compliance functions across the group's global jurisdictions including Nigeria, the Cayman Islands, the United Arab Emirates, the United Kingdom, and the United States. He brings over eighteen years of experience in corporate and commercial law, previously serving as a partner at a leading pan-African law firm and as General Counsel of a major Nigerian financial institution. He holds an LLM from Harvard Law School and was called to the Nigerian Bar with distinction.
+Group Chief People Officer
+Ngozi Adeyemi | Lagos, Nigeria
+Ngozi Adeyemi is Group Chief People Officer of SWAD Holdings Ltd, responsible for talent strategy, executive recruitment, and organisational culture across all ten subsidiaries. She has spent her career building high-performance leadership teams in complex, multi-sector organisations across Africa and the United Kingdom. Prior to joining SWAD, she served as Chief HR Officer at a leading Nigerian bank and as a senior talent partner at a global professional services firm. She holds a degree in Organisational Psychology from the University of Ibadan and an MSc in Human Resource Management from the University of Manchester.
+Director — SWAD Corporate Intelligence Office
+Olumide Fashola | Lagos, Nigeria
+Olumide Fashola is the Director of the SWAD Corporate Intelligence Office, the group's internal intelligence, risk, and security function. He brings an extensive background in strategic intelligence, enterprise risk, and executive protection, having served in senior roles across both the public and private sectors in Nigeria and internationally. His directorate covers geopolitical risk analysis, corporate intelligence, counterparty due diligence, reputational risk management, and group-wide security — including SWAD Security Services. He holds advanced qualifications in intelligence and risk management from institutions in Nigeria, the UK, and the USA.
+Chief Executive Officer — SWAD Foundation
+Dr. Amara Osei | Lagos, Nigeria
+Dr. Amara Osei is the Chief Executive Officer of the SWAD Foundation, the philanthropic arm of the SWAD group. She leads the Foundation's strategy, programmes, and partnerships across its six focus areas — global health, education, social justice, innovation, arts and culture, and community service. Dr. Osei brings over twenty years of experience in international development, philanthropy, and social investment, having held leadership roles at major global foundations and United Nations agencies. She holds a Doctorate in Public Health from Johns Hopkins University and a Master's in Development Economics from Oxford University.
+Page 5: Subsidiaries
+  DESIGN NOTE: URL: /subsidiaries  |  Template: Overview hub linking to 10 individual sub-pages  |  Tone: Sector authority and breadth
+5.1  Page Hero
+Headline:
+Ten Companies. One Group. Built to Endure.
+Body:
+Each SWAD subsidiary is an independently governed operating company — with its own board, management, and balance sheet — united by common ownership, shared governance standards, and a singular long-horizon vision.
+5.2  Subsidiary Listing
+  DESIGN NOTE: Rich card grid. All 10 subsidiaries displayed. Each card: subsidiary name in bold large type, sector label in gold small caps, 2-sentence description, and a gold arrow link to the individual page. Dark navy background with warm white cards.
+The following are the ten SWAD subsidiaries to be listed, each linking to its dedicated page:
+SWAD Digital Solutions Ltd
+/subsidiaries/digital
+SWAD Energy Ltd
+/subsidiaries/energy
+SWAD Integrated Logistics Ltd
+/subsidiaries/logistics
+SWAD Developments Ltd
+/subsidiaries/developments
+SWAD Financial Services Ltd
+/subsidiaries/financial-services
+SWAD InfraTel Ltd
+/subsidiaries/infratel
+SWAD Agro International Ltd
+/subsidiaries/agro
+SWAD Global Resources Ltd
+/subsidiaries/global-resources
+SWAD Capital Ltd
+/subsidiaries/capital
+SWAD Enterprises Ltd
+/subsidiaries/enterprises
+Page 5a: SWAD Digital Solutions Ltd
+  DESIGN NOTE: URL: /subsidiaries/digital  |  Visual aesthetic: Data centre, server rows, circuit boards — dark tech feel with gold accents
+Hero
+The Digital Infrastructure of Africa's Future Economy.
+SWAD Digital Solutions Ltd is the group's technology and digital infrastructure subsidiary, building the cloud systems, enterprise platforms, and consumer applications that underpin Africa's digital economy.
+What We Do
+Cloud Infrastructure
+Compute services, GPU farms, AI data centres, web hosting, and domain management services for enterprises and developers across Africa.
+Enterprise Systems
+B2B SaaS, Enterprise SaaS, ERP implementations, enterprise AI solutions, and managed cybersecurity services for organisations across sectors.
+Consumer Platforms
+Digital streaming, healthcare applications, and digital news services for African consumers.
+IT Services
+Technology consulting, IT outsourcing, and managed services for enterprises and institutions.
+IT Hardware
+Fabless chip design, server manufacturing, memory products, and sensor technologies.
+Our Approach
+SWAD Digital Solutions operates at the intersection of infrastructure and application — building the foundational technology stack that Africa's businesses, governments, and consumers will rely on, while simultaneously developing the products that run on top of it. Every product we build is designed for African operating conditions first and for global standards always.
+Visit Website 
+Put the website link www.swaddigitalsolutions.com
+Page 5b: SWAD Energy Ltd
+  DESIGN NOTE: URL: /subsidiaries/energy  |  Visual: Refinery, LNG plant, solar fields, fuel retail stations — scale and modernity
+Hero
+Fuelling Africa's Growth — From the Wellhead to the Last Mile.
+SWAD Energy Ltd is the group's integrated energy subsidiary, spanning upstream exploration and production, gas processing, power generation, petroleum product trading, fuel retail, and off-grid distributed energy solutions.
+What We Do
+Exploration & Production
+Crude oil and natural gas E&P activities across proven and frontier African basins.
+Gas Processing
+LNG and LPG liquefaction, storage, and gas processing infrastructure.
+Power Generation
+Gas-fired, coal, solar, wind, hydro, and waste-to-power generation projects across Africa.
+Petroleum Product Trading
+LPG, PMS (petrol), AGO (diesel), crude oil, and LNG trading operations.
+Transmission & Distribution
+Electricity transmission infrastructure and last-mile power distribution networks.
+Midstream & Storage
+Tank farm operations, pipeline infrastructure, and petroleum product terminal management.
+Trading/Retail
+A fuel retail and trading network serving customers across Africa.
+Off-Grid & Distributed Energy
+Solar power systems, battery energy storage (BESS), and mini-grid deployments providing clean, reliable energy to communities and businesses beyond the reach of the national grid.
+Our Approach
+SWAD Energy is committed to addressing Africa's energy access gap across both the conventional and renewable spectrum. We recognise that Africa's energy transition requires a pragmatic, dual-track approach — expanding access to reliable conventional energy while simultaneously building the distributed renewable infrastructure that will define the continent's long-term energy future. Our off-grid and distributed energy division is central to this mission, bringing power to underserved communities and commercial clients through solar, BESS, and mini-grid technology.
+Contact
+Partnership and business development enquiries: Info@swadonline.com
+Page 5c: SWAD Integrated Logistics Ltd
+  DESIGN NOTE: URL: /subsidiaries/logistics  |  Visual: Ports, warehouses, container terminals, cold chain trucks
+Hero
+Moving Africa's Commerce. Connecting Africa's Markets.
+SWAD Integrated Logistics Ltd provides the physical infrastructure and operational capability to move, store, and clear goods across Africa — from bonded terminals and cold-chain warehouses to multimodal transport networks and procurement services.
+What We Do
+Procurement Services
+Institutional procurement brokerage and end-to-end supply chain management services for small and large buyers and importers.
+Warehousing & Distribution
+General cargo, cold-chain, hazardous chemical, and bulk grain warehousing and distribution facilities.
+Transportation
+Barge, railcar, road, feeder aviation, and last-mile delivery capabilities.
+Port Operations
+Seaport, inland container depot, and river port management and operational services.
+Bonded Terminals
+A network of bonded terminals across key African trade corridors — providing customs-bonded storage and clearance services adjacent to major ports and border crossings.
+Our Approach
+Africa's trade infrastructure requires both physical investment and operational sophistication. SWAD Integrated Logistics is building a continent-scale logistics network that reduces the cost of trade, shortens supply chains, and gives African businesses access to the kind of logistics infrastructure that global companies take for granted. Every facility we build and every route we operate is a step toward an African market that moves as efficiently as any in the world.
+Contact
+Partnership and business development enquiries: Info@swadonline.com
+Page 5d: SWAD Developments Ltd
+  DESIGN NOTE: URL: /subsidiaries/developments  |  Visual: Architectural renders, luxury interiors, skyline photography
+Hero
+Building the Skylines and Sanctuaries of Africa's Prosperity.
+SWAD Developments Ltd is the group's real estate development and hospitality subsidiary, delivering commercial, residential, mixed-use, and hospitality assets of the highest quality across Nigeria and Africa.
+What We Do
+Commercial Development
+Grade-A office buildings and commercial towers built to international standards for corporate occupiers and institutional investors.
+Residential Development
+Premium residential estates and apartment developments designed for Nigeria's growing professional class and expatriate communities.
+Retail & Mixed-Use
+Retail centres, mixed-use complexes, and landmark integrated developments that anchor urban districts.
+Hospitality
+Luxury hotels, destination resorts, and branded serviced residences — creating world-class hospitality experiences rooted in African culture.
+Rental Portfolio
+A long-term income-generating portfolio of commercial and residential rental assets.
+Our Approach
+SWAD Developments approaches real estate as an act of city-building, not merely property development. Every project we undertake is designed to contribute to the urban fabric of its location — raising the standard of what African cities expect from their buildings, their public spaces, and their communities. We build assets intended to be landmarks for generations, not developments optimised for quick exit.
+Visit Website 
+Put the website link here www.swaddevelopments.com
+Page 5e: SWAD Financial Services Ltd
+  DESIGN NOTE: URL: /subsidiaries/financial-services  |  Visual: Abstract finance — clean, data-driven, institutional
+Hero
+The Financial Architecture for Africa's Next Economy.
+SWAD Financial Services Ltd is the group's financial services subsidiary, providing the capital, payments, credit, and advisory infrastructure that powers businesses across Africa and serves clients globally.
+What We Do
+Asset Management
+Fund management, wealth advisory, treasury management, and escrow services for institutions and high-net-worth clients.
+Credit Solutions
+Corporate lending, project finance, mezzanine capital, and structured debt products for businesses and infrastructure projects.
+Enterprise Payments
+Cross-border payment infrastructure, foreign exchange conversion, and settlement services for enterprises and financial institutions.
+Crypto OTC Desk
+Institutional over-the-counter cryptocurrency trading and settlement services.
+Digital Banking
+Full-service digital banking products and services for retail and SME clients.
+Insurance
+General and specialist insurance products across personal and commercial lines.
+Securities Brokerage
+Equities and fixed income brokerage services for institutional and sophisticated individual clients.
+Our Approach
+SWAD Financial Services is being built to serve the full spectrum of financial needs across Africa — from the infrastructure project developer seeking long-term structured debt to the retail customer banking digitally for the first time. We believe that access to sophisticated, reliable financial services is one of the most powerful accelerants of economic development, and we are building the infrastructure to deliver it at scale.
+Contact
+Partnership and business development enquiries: Info@swadonline.com
+Page 5f: SWAD InfraTel Ltd
+  DESIGN NOTE: URL: /subsidiaries/infratel  |  Visual: Cell towers at sunset, fibre splicing, data centre cooling halls
+Hero
+The Backbone of Africa's Connected Future.
+SWAD InfraTel Ltd builds and operates the telecommunications and digital infrastructure that keeps Africa connected — from passive tower assets and fibre networks to active mobile network operations and data centre facilities.
+What We Do
+Tower Infrastructure
+Cell towers, rooftop installations, distributed antenna systems (DAS), and small cell networks serving mobile operators across Africa.
+Fibre Optic Networks
+Metropolitan, long-haul, cross-border, and wholesale fibre optic connectivity infrastructure.
+Data Centres
+Carrier-neutral, hyperscale-ready, and edge data centre development and operation across key African cities.
+Telecommunications
+Mobile network operations (MNO), MVNO services, eSIM, virtual number infrastructure, and broadband ISP services.
+Our Approach
+Connectivity is not a luxury. It is the precondition for everything else Africa wants to build — its digital economy, its financial inclusion, its educational systems, its healthcare infrastructure. SWAD InfraTel exists to close the connectivity gap with the same long-horizon commitment that characterises everything the SWAD group builds. We are not building for today's bandwidth demand — we are building for the demand that Africa's growth will generate over the next thirty years.
+Contact
+Partnership and business development enquiries: Info@swadonline.com
+Page 5g: SWAD Agro International Ltd
+  DESIGN NOTE: URL: /subsidiaries/agro  |  Visual: Grain storage, food processing facility, farm landscape, cold chain
+Hero
+Feeding the Continent. Trading the World.
+SWAD Agro International Ltd is the group's agriculture and food business, spanning frozen protein cold-chain distribution, food production and processing, farming operations, and global soft commodity trading.
+What We Do
+Frozen Protein
+Sourcing, importing, and distributing frozen fish, beef, poultry, and lamb through a cold-chain network serving consumers and institutional buyers across Nigeria and Africa.
+Food Production & Processing
+Rice milling, flour processing, sugar refining, and vegetable oil production serving domestic food markets.
+Farming
+Large-scale livestock and crop farming operations contributing to domestic food production and supply chain integration.
+Agro Trading
+Global sourcing, trading, and distribution of grains, edible oils, and soft commodities, with a trading desk serving institutional buyers across Africa.
+Our Approach
+Food security is one of Africa's most urgent structural challenges — and one of its most significant commercial opportunities. SWAD Agro International is building an integrated agribusiness platform that connects global supply with African demand, reduces post-harvest losses, strengthens cold-chain infrastructure, and builds domestic food processing capacity. We approach agriculture as an industry, not a development project.
+Contact
+Partnership and business development enquiries: Info@swadonline.com
+Page 5h: SWAD Global Resources Ltd
+  DESIGN NOTE: URL: /subsidiaries/global-resources  |  Visual: Open-pit mine, smelter, refined metal bars, critical minerals
+Hero
+The Minerals That Build the Modern World. Sourced by SWAD.
+SWAD Global Resources Ltd is the group's mining and metals subsidiary, engaged in the exploration, extraction, processing, and trading of critical minerals and metals that underpin global industry and the clean energy transition.
+What We Do
+Gold
+Exploration, mining, and refining of gold across African and global mining jurisdictions.
+Coal
+Coal extraction, processing, and supply to industrial and energy customers.
+Lithium
+Resource development and battery-grade lithium processing for the global clean energy supply chain.
+Copper
+Copper mining and refining operations.
+Cobalt
+Cobalt exploration and processing.
+Nickel
+Nickel mining, refining, and intermediary product manufacturing.
+Metals Trading
+Global import, export, and trading desk operations across all metal categories.
+Our Approach
+Africa holds a disproportionate share of the world's critical mineral reserves — yet has historically captured very little of the value generated from their extraction. SWAD Global Resources is building an integrated mining and metals business that is designed to change that equation: responsible, efficient, and increasingly processing minerals closer to source, retaining more value on the continent while supplying global markets that depend on Africa's mineral endowment.
+Contact
+Partnership and business development enquiries: Info@swadonline.com
+Page 5i: SWAD Capital Ltd
+  DESIGN NOTE: URL: /subsidiaries/capital  |  Visual: Abstract capital flows, boardroom, portfolio mapping — sophisticated and minimal
+Hero
+Allocating Capital to Africa's Most Compelling Opportunities.
+SWAD Capital Ltd is the group's investment management subsidiary, making equity investments, venture capital allocations, strategic stakes, and fund-of-funds commitments across private and public markets in Africa and globally.
+What We Do
+Equity Investments
+Majority and minority stakes in private and listed companies, with active board participation and a long-horizon ownership philosophy.
+Venture Capital
+Early and growth-stage investments in African and global technology and emerging-tech companies.
+Strategic Investments
+Joint ventures, co-investments, and strategic stakes that complement and accelerate the SWAD group's sectoral expansion.
+Fund of Funds
+Limited partner investments in third-party fund managers across Africa, emerging markets, and globally.
+Our Approach
+SWAD Capital applies the same patient, long-horizon philosophy to external investment that the SWAD group applies to its own subsidiaries. We are not cycle traders. We are conviction investors — backing management teams we trust, in markets we understand, at valuations that reflect long-term value rather than short-term sentiment. Our advantage is permanence of capital and depth of sectoral knowledge across a group that spans the African economy.
+Contact
+Co-investment and partnership enquiries: Info@swadonline.com
+Page 5j: SWAD Enterprises Ltd
+  DESIGN NOTE: URL: /subsidiaries/enterprises  |  Visual: Airport terminal, toll plaza, urban city development, water treatment plant
+Hero
+The Infrastructure of Governance. The Systems of Civilisation.
+SWAD Enterprises Ltd is the group's infrastructure concessions subsidiary, developing and operating the public infrastructure on which modern cities, economies, and societies depend.
+What We Do
+Airport Development & Management
+Commercial, cargo, and private airport development, management, and concession operations.
+Tolling Infrastructure
+Road, bridge, and railway tolling design, build, and operation under PPP and concession frameworks.
+Municipal Waste Management
+City-scale waste collection, processing, and recycling services for municipal and commercial clients.
+Municipal Water Systems
+Water treatment, distribution, and sanitation infrastructure development and operation.
+Integrated Urban City Zones
+Master-planned urban development zones and city-within-city projects combining commercial, residential, industrial, and civic infrastructure.
+Our Approach
+The gap between what African cities need and what currently exists is one of the defining challenges of our time — and one of the most significant long-term investment opportunities on the continent. SWAD Enterprises is building the concession, partnership, and operational infrastructure to fill that gap — working alongside governments, development finance institutions, and private co-investors to develop the airports, roads, water systems, and urban zones that African populations deserve and African economies require.
+Contact
+Government and institutional partnership enquiries: Info@swadonline.com
+Page 6: Our Strategy
+  DESIGN NOTE: URL: /strategy  |  Template: Editorial long-form  |  Tone: Intellectual, decisive, future-facing
+6.1  Page Hero
+Long-horizon clarity. Deployed with discipline.
+SWAD's strategy is not a document. It is a philosophy — about how capital should be allocated, how businesses should be governed, and what it truly means to build something of lasting consequence.
+6.2  The Patient Capital Thesis
+Heading:
+We Are Not in a Hurry. That Is Our Advantage.
+Body:
+Most capital is structurally impatient. Quarterly earnings pressure, fund lifecycle constraints, short-term investor expectations — these forces shape the decisions of even the best-intentioned organisations. SWAD operates differently. As a permanently private group, we are able to make decisions based entirely on what is right for the long-term value of each business — without exception.
+This is not a philosophical luxury. It is a structural competitive advantage. Our businesses can absorb the early capital intensity of category creation, sustain investment through cyclical downturns, and allocate counter-cyclically when other capital sources are forced to retreat. Patient capital, properly deployed, compresses the time between insight and industry leadership.
+6.3  The Africa Thesis
+Heading:
+Africa Is Not a Frontier Market. It Is the Frontier Economy.
+Body:
+The world's youngest population. The fastest-growing consumer markets. A middle class in rapid formation. Infrastructure deficits that represent both a challenge to be addressed and decades of investment opportunity to be captured. SWAD was built for this moment, and designed to be present and relevant at every moment that follows.
+We are not extractive investors. We are not development-focused donors. We are builders — creating lasting private enterprise that strengthens the fabric of African economies while generating durable long-run returns for the group's permanent owners.
+6.4  Diversification as Resilience
+Heading:
+Ten Sectors. One Balance Sheet. Durable Through Every Cycle.
+Body:
+The breadth of the SWAD portfolio is not a symptom of unfocused ambition — it is a deliberate expression of how we think about long-run resilience. Across ten sectors, SWAD has exposure to the full arc of African economic development: the digital infrastructure that enables it, the energy that powers it, the financial services that fund it, the logistics that moves it, the real estate that houses it, and the mining that supplies its raw materials.
+Cyclical downturns in any one sector are absorbed by strength in others. Cross-subsidiary synergies generate efficiencies and opportunities unavailable to single-sector operators. And the cumulative intelligence of a group operating at this breadth gives every individual subsidiary a strategic edge that no standalone company can replicate.
+6.5  Governance as Strategy
+SWAD's governance model — independent boards, professional management, Big 4 audit, group-level intelligence and risk oversight — is not just a compliance posture. It is a strategic investment. The quality of our governance enables us to attract the best executive talent, access the best capital partners, win the confidence of governments and regulators, and build the institutional reputation that a group of this ambition requires. Governance is how we earn the right to operate at scale.
+Page 7: Governance
+  DESIGN NOTE: URL: /governance  |  Template: Structured institutional document  |  Tone: Rigorous, professional, credibility-building
+7.1  Page Hero
+Governed Like a Public Company. Owned Like a Family Business.
+SWAD Holdings applies institutional-grade governance standards across every subsidiary — independent boards, professional management, Big 4 audit, and group-level oversight that protects the integrity and reputation of everything the group builds.
+7.2  Group Governance Framework
+Board Independence
+Each SWAD subsidiary is governed by an independent board of directors with a non-executive majority. Directors are appointed for expertise and independence, not affiliation.
+Executive Management
+Each subsidiary is managed by a professionally appointed Chief Executive Officer selected on merit, from both internal and external talent pools.
+Audit Standard
+A Big 4 audit firm is appointed for each subsidiary. No exceptions. Annual audits are conducted across the group.
+Financial Reporting
+Quarterly management accounts are produced at the subsidiary level. Group-level consolidated reporting is produced annually.
+Legal Compliance
+The Group General Counsel leads compliance across all jurisdictions including Nigeria, the Cayman Islands, the UAE, the UK, and the USA, supported by external counsel in each jurisdiction.
+Capital Discipline
+Investment decisions are governed by a structured authorisation framework with defined thresholds at both subsidiary and holding company level.
+7.3  SWAD Corporate Intelligence Office
+The SWAD Corporate Intelligence Office (SCIO) is the group's internal intelligence, risk, and security function, reporting directly to the Executive Chairman. The SCIO provides group-wide risk intelligence, counterparty due diligence, reputational risk management, and physical and cyber security services through SWAD Security Services — ensuring that the group's assets, people, and reputation are protected across every jurisdiction in which it operates.
+7.4  Our Governance Philosophy
+We believe that rigorous governance is not a constraint on building great businesses — it is a prerequisite. The standards we apply across SWAD are not the minimum required. They are the standard we believe reflects what the group is — and what it intends to become. Every subsidiary is built to be independently credible: capable of standing alone before any investor, regulator, partner, or counterparty, and meeting the highest expectations at every level.
+Page 8: SWAD Foundation
+  DESIGN NOTE: URL: /foundation  |  Template: Mission-driven, warm, human-centred  |  Tone: Purposeful, generous, global  |  Design shift: Warm earth tones alongside gold — ochres, soft greens — while retaining the dark navy base for hero and major sections
+8.1  Page Hero
+  DESIGN NOTE: Background: full-viewport image — a classroom in West Africa or a community healthcare worker, with a dark navy overlay at 60%. Headline in white. This page carries a warmer, more human energy than the corporate pages while remaining visually consistent.
+Built on Prosperity. Bound by Purpose.
+Sub-headline:
+The SWAD Foundation is the philanthropic expression of the SWAD group's belief that commercial success carries a corresponding obligation — to the communities that host our businesses, the societies whose infrastructure we use, and the generations who will inherit the world we shape.
+CTA:
+"Our Work"  →  Scrolls to focus areas section
+8.2  About the Foundation
+Heading:
+A Permanent Commitment to People.
+Body:
+The SWAD Foundation is the philanthropic arm of the SWAD group, funded by an annual allocation of the group's free cash flow, supplemented by direct contributions from the Ezinwoke family. It is governed independently by a professional leadership team and board, with a mandate to create meaningful, measurable impact across six global focus areas.
+The Foundation is being built as a permanent institution — not a corporate giving programme that rises and falls with business cycles. Its endowment model is designed to ensure that it can give generously and consistently over decades, regardless of any single year's performance. We do not give from surplus. We give from structure.
+8.3  Foundation Leadership
+  DESIGN NOTE: Two-column layout: portrait left, bio right. Warm white background.
+Chief Executive Officer — SWAD Foundation
+Dr. Amara Osei
+Dr. Amara Osei leads the SWAD Foundation as its Chief Executive Officer, overseeing strategy, programmes, and partnerships across all six focus areas. She brings over twenty years of experience in international development, philanthropy, and social investment, having held leadership roles at major global foundations and United Nations agencies. Her work has spanned education access in Sub-Saharan Africa, global health programming, and social justice advocacy across four continents. Under her leadership, the SWAD Foundation is being built as a world-class philanthropic institution — rigorous in its governance, ambitious in its giving, and deeply rooted in the communities it serves.
+8.4  Focus Areas
+  DESIGN NOTE: Six-card grid on warm white background. Each card: gold icon, focus area name in bold dark navy, 3–4 line description. Warm cream card background with subtle gold border on hover.
+Global Health
+Funding access to healthcare infrastructure, disease prevention, maternal health, and medical research — with a particular focus on underserved communities across Africa and the Global South.
+Education
+Supporting access to quality education from primary through to postgraduate and vocational levels. Building educational infrastructure, endowing scholarships, and partnering with institutions that broaden opportunity.
+Social Justice
+Advocacy and funding for human rights, legal aid, community organising, and the structural reforms that build more equitable societies.
+Innovation
+Backing African innovators, scientists, technologists, and entrepreneurs whose ideas will shape the continent's — and the world's — next chapter.
+Arts & Culture
+Preserving, celebrating, and amplifying African artistic heritage and contemporary cultural production — because a people's culture is their most enduring capital.
+Community Service
+Partnering with grassroots organisations to deliver direct services: food security, clean water, housing support, and social cohesion programmes in the communities where SWAD operates.
+8.5  The Endowment Model
+Heading:
+Giving That Does Not Depend on Good Years.
+Body:
+The Foundation is structured around a permanent endowment — a pool of invested capital whose returns fund giving in perpetuity. Modelled on the endowment structures of the world's great universities and medical foundations, this approach ensures that the SWAD Foundation can give generously regardless of any individual year's economic conditions.
+The endowment is managed by professional investment managers appointed by the Foundation's board, under an investment policy designed to preserve the real value of principal while generating consistent annual distributions for programme delivery. Family contributions supplement the ongoing FCF allocation in building the endowment over time.
+8.6  Partner With the Foundation
+The SWAD Foundation actively seeks partners — whether implementation organisations, co-funders, or civil society collaborators — who share our commitment to meaningful, durable impact. Organisations seeking partnership or wishing to learn more about our programmes are invited to reach out through our dedicated channel.
+CTA:
+"Partner With Us"  →  Links to Foundation-specific contact form
+Email:
+Info@swadonline.com
+Page 9: Newsroom
+  DESIGN NOTE: URL: /newsroom  |  Template: Clean list/grid of press releases and announcements  |  Tone: Official, factual, institutional
+9.1  Page Hero
+Headline:
+Official News & Announcements from SWAD Holdings Ltd
+Sub-headline:
+This section contains official press releases, major group milestones, and announcements issued by SWAD Holdings Ltd and its subsidiaries. For media enquiries, please contact our communications team directly.
+9.2  Press Release Format
+  DESIGN NOTE: Card grid. Each card: date in gold small caps, headline in bold, 2-line excerpt, Read More link. Most recent at top. Filter bar by subsidiary, topic, and year.
+Sample launch announcement for the website:
+Date:
+[Launch Date]
+Headline:
+SWAD Holdings Ltd Launches Official Website, Introducing its Diversified Global Conglomerate to International Audiences
+Opening paragraph:
+SWAD Holdings Ltd — a Cayman Islands-incorporated, Lagos-headquartered global investment and operating group — today launched its official website at swadholdingsltd.com, providing the first comprehensive public presentation of the group's architecture, strategy, ten wholly owned subsidiaries, and philanthropic mission to partners, governments, and the global business community.
+9.3  Media Contact
+Press Enquiries
+Info@swadonline.com
+Response Time
+All media enquiries are responded to within 24 business hours
+Spokespersons
+All official statements are issued by the Group Communications function or approved by the Executive Chairman's office
+Page 10: Careers
+  DESIGN NOTE: URL: /careers  |  Template: Employer brand + open roles listing  |  Tone: Ambitious, selective, inspiring
+10.1  Page Hero
+Build Something That Lasts. Build It With Us.
+Sub-headline:
+SWAD is building ten world-class companies simultaneously, and we need exceptional people to build them. If you are driven by purpose, committed to excellence, and thinking on a long horizon — we want to hear from you.
+10.2  Why SWAD
+Scale of Ambition
+You will work on challenges that matter — at a scale that most organisations never reach. From continent-wide infrastructure to frontier technology.
+Long-Horizon Culture
+We do not optimise for short-term metrics. You will be rewarded for building the right things, well — even when doing so takes time.
+Institutional Quality
+You will operate within a governance framework as rigorous as any listed multinational, giving you the structure and resources to deliver at the highest level.
+African Impact
+Your work will have a measurable effect on the trajectory of African economies and communities. That is not incidental to the job — it is the job.
+10.3  Open Roles
+  DESIGN NOTE: Dynamic listing filtered by subsidiary and function. Each card: role title, subsidiary, location, employment type, and Apply button linking to the application form or ATS.
+SWAD recruits across all ten subsidiaries and at the group holding company level. Roles are typically at the executive and senior management tier. If no listed role currently matches your profile, we encourage you to submit a speculative application — we review all profiles against our ongoing leadership pipeline.
+10.4  Speculative Applications
+Heading:
+No Role Listed? Apply Anyway.
+Body:
+SWAD is in active development across all subsidiaries. The right person creates the role. Submit your CV and a brief statement of what you would build with us — we review every profile received.
+Form Fields:
+Full Name | Email | Phone | Preferred Subsidiary or Function | Upload CV (PDF) | Statement — max 300 words
+Page 11: Contact
+  DESIGN NOTE: URL: /contact  |  Template: Multi-channel contact segmented by enquiry type  |  Tone: Accessible but institutional
+11.1  Page Hero
+Headline:
+Get in Touch with SWAD Holdings Ltd
+Sub-headline:
+We engage with partners, governments, institutions, media, and talent from around the world. Please select the nature of your enquiry below to ensure it reaches the right team.
+11.2  Enquiry Channels
+  DESIGN NOTE: Four visual category cards at the top of the page. Click to expand the relevant contact details or navigate to a dedicated form.
+Partnership & Business Development
+For joint venture proposals, strategic partnerships, co-investment opportunities, and business development discussions across any SWAD subsidiary. Email: Info@swadonline.com
+Media & Press
+For journalists, documentary producers, and media organisations seeking comment, interview access, or background on the SWAD group. Email: Info@swadonline.com
+Careers & Recruitment
+For career enquiries, executive search firms, and speculative applications. Email: Info@swadonline.com — or visit /careers for open roles.
+General Enquiries
+For all other correspondence including government relations, community liaison, and general enquiries. Email: Info@swadonline.com
+11.3  Office Locations
+Lagos, Nigeria
+Group Headquarters — primary operational centre for all ten subsidiaries
+London, United Kingdom
+European office — institutional relationships and capital markets
+Dubai, UAE
+Middle East hub — international partnerships and investment activity
+New York, USA
+North American presence — institutional and transatlantic relationships
